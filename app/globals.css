@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-body: 'Inter', sans-serif;
+    --font-pixel: 'Press Start 2P', system-ui;
+    --font-cursive: 'Caveat', cursive;
+    --bg: #0a0a0b;
+    --card: #141416;
+    --border: #2a2a2e;
+    --pastel-pink: #ffb5c2;
+    --pastel-mint: #b8e6d5;
+    --pastel-lavender: #e2d5f1;
+    --pastel-blue: #a8d8ea;
+    --pastel-peach: #ffdab9;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-2xl font-medium transition-all duration-200;
+  }
+  .btn-primary {
+    @apply bg-[var(--pastel-pink)] text-black hover:brightness-110;
+  }
+  .btn-secondary {
+    @apply bg-[var(--card)] border border-[var(--border)] hover:border-pastel-lavender/50;
+  }
+  .card {
+    @apply bg-[var(--card)] border border-[var(--border)] rounded-3xl p-6;
+  }
+  .font-pixel {
+    font-family: var(--font-pixel), monospace;
+  }
+  .font-cursive {
+    font-family: var(--font-cursive), cursive;
+  }
+}
